@@ -3,7 +3,7 @@ To gather high-quality resources on various secular domains in one place.
 
 **Q1: Why should I learn stuff from totally unrelated domains?**
 
-**A: **
+**A:**
 
 [This Article](https://observer.com/2018/05/people-with-too-many-interests-more-likely-successful-polymath-entrepreneurship-antifragile/)
 
