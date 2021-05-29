@@ -1,6 +1,24 @@
-To gather high-quality resources on various secular domains in one place.
+# To gather high-quality resources on various secular domains in one place.
 
-// Image from Wikipedia
+![Outline of Academic Disciplines](https://upload.wikimedia.org/wikipedia/commons/c/cf/Academic_disciplines_%28collage%29.jpg)
+
+By Collective, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=62858409
+
+## Categories - A Glimpse
+
+**Humanities** - History, Languages, Literature, Law, Philosophy
+
+**Social Sciences** - Anthropology, Economics, Geography, Political Science, Psychology, Sociology
+
+**Natural Sciences** - Biology, Chemistry, Earth Science, Space Sciences, Physics
+
+**Formal Sciences** - Computer Science, Mathematics
+
+**Applied Sciences** - Business, Engineering, Technology, Medicine, Health
+
+[Click here for the complete list](https://en.wikipedia.org/wiki/Outline_of_academic_disciplines)
+
+## Q&A
 
 **Q1: Why should I learn stuff from totally unrelated domains?**
 
