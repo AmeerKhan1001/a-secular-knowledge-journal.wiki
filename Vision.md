@@ -1,5 +1,6 @@
 To gather high-quality resources on various secular domains in one place.
 
+// Image from Wikipedia
 
 **Q1: Why should I learn stuff from totally unrelated domains?**
 
@@ -20,6 +21,6 @@ Likewise, many of the most impactful individuals, both contemporary and historic
 **A:**
 
 You're awesome! 
-If you are familiar with Git, you raise a PR. 
+If you are familiar with Git & Github, you can raise a PR with your resources - markdown preferred. 
 Else you can send those resources through Gmail, LinkedIn, or Instagram.
-Click on the icons at the bottom of the page.
+Click on the icons at the bottom of the page to do so.
